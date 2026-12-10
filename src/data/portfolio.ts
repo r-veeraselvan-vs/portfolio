@@ -261,7 +261,7 @@ export const FEATURED_PERSONAL_PROJECT = {
   name: 'Neon Arcade',
   badge: 'Personal Project',
   category: 'Browser Arcade Games',
-  liveUrl: 'https://neon-arcade.vs-browser-games.workers.dev/',
+  liveUrl: 'https://neon-arcade.veeraselvan.workers.dev/',
   description:
     'A browser-based arcade gaming website featuring interactive games that users can play directly in their browsers without any downloads or installations.',
   highlights: [
@@ -523,7 +523,7 @@ export const INTERESTS: InterestItem[] = [
     iconName: 'Gamepad2',
     featuredLink: {
       label: 'Play Neon Arcade',
-      href: 'https://neon-arcade.vs-browser-games.workers.dev/',
+      href: 'https://neon-arcade.veeraselvan.workers.dev/',
     },
   },
   {
