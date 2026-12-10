@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-peacock-deep: #005F73;
+  --color-peacock-teal: #008C95;
+  --color-peacock-turquoise: #20B2AA;
+  --color-peacock-cyan: #00B4D8;
+  --color-peacock-navy: #073B4C;
+  --color-surface-soft: #F8FAFC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #073B4C;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.peacock-gradient {
+  background: linear-gradient(135deg, #005F73 0%, #008C95 50%, #20B2AA 100%);
+}
+
+.peacock-gradient-text {
+  background: linear-gradient(135deg, #005F73 0%, #008C95 52%, #00B4D8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.peacock-border-subtle {
+  border-color: rgba(0, 95, 115, 0.12);
+}
+
+.peacock-shadow {
+  box-shadow: 0 10px 30px -10px rgba(7, 59, 76, 0.08), 0 4px 12px -4px rgba(0, 140, 149, 0.06);
+}
+
+.peacock-shadow-hover {
+  box-shadow: 0 20px 40px -12px rgba(0, 95, 115, 0.14), 0 8px 20px -6px rgba(32, 178, 170, 0.12);
+}
+
+.bg-grid-peacock {
+  background-image: radial-gradient(rgba(0, 95, 115, 0.09) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
